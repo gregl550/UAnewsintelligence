@@ -9,7 +9,7 @@ from pathlib import Path
 logger = logging.getLogger(__name__)
 
 HISTORY_FILE = Path(__file__).parent / "seen_stories.json"
-DEDUP_DAYS = 30
+DEDUP_DAYS = 365
 AGE_FILTER_DAYS = 3
 HEADLINE_CONTEXT_DAYS = 14
 
@@ -51,7 +51,7 @@ def load() -> list[dict]:
 
 
 def save(entries: list[dict]) -> None:
-    """Prune entries older than 30 days and write to seen_stories.json."""
+    """Prune entries older than DEDUP_DAYS and write to seen_stories.json."""
     cutoff = (date.today() - timedelta(days=DEDUP_DAYS)).isoformat()
     pruned = [e for e in entries if e.get("date_sent", "") >= cutoff]
     removed = len(entries) - len(pruned)

@@ -117,7 +117,7 @@ def main() -> None:
     logger.info("STEP 0 — Loading story history")
     import story_history
     history_entries = story_history.load()
-    logger.info(f"  {len(history_entries)} entries in 30-day history")
+    logger.info(f"  {len(history_entries)} entries in {story_history.DEDUP_DAYS}-day history")
 
     # Step 1: Scrape (72h on Mondays to cover the full weekend)
     is_monday = datetime.now().weekday() == 0
@@ -154,8 +154,8 @@ def main() -> None:
     recent_ctx = story_history.recent_context(history_entries)
     prev_headlines, prev_exec_summary = _load_prev_context()
     logger.info(
-        f"  Dedup: {len(seen_urls)} seen URLs, {len(seen_titles)} seen titles (30-day window); "
-        f"{len(recent_ctx)} context lines for Claude (14-day window)"
+        f"  Dedup: {len(seen_urls)} seen URLs, {len(seen_titles)} seen titles ({story_history.DEDUP_DAYS}-day window); "
+        f"{len(recent_ctx)} context lines for Claude ({story_history.HEADLINE_CONTEXT_DAYS}-day window)"
     )
 
     # In dry-run mode, log which articles would be removed by dedup before Claude sees them
