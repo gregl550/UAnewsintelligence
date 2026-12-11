@@ -1,8 +1,8 @@
 # Environment — never commit credentials
 .env
 
-# Runtime output
-logs/
+# Runtime output — keep logs/archive/ tracked so the Friday digest can read it
+logs/*.log
 __pycache__/
 *.pyc
 *.pyo

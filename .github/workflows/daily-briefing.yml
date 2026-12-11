@@ -35,15 +35,15 @@ jobs:
           SENDER_NAME: ${{ secrets.SENDER_NAME }}
         run: python main.py
 
-      - name: Commit updated seen_stories.json
+      - name: Commit seen_stories.json and today's archive briefing
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add seen_stories.json
+          git add seen_stories.json logs/archive/
           if git diff --staged --quiet; then
-            echo "No changes to seen_stories.json — skipping commit and push"
+            echo "No changes — skipping commit and push"
           else
-            git commit -m "chore: update seen_stories [skip ci]"
+            git commit -m "chore: update seen_stories and archive [skip ci]"
             git pull --rebase
             git push
           fi
