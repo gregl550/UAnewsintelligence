@@ -7,6 +7,7 @@ import time
 import anthropic
 
 from config import CLAUDE_MODEL, MAX_ARTICLES_PER_CALL, RELEVANCE_KEYWORDS
+from story_history import normalize_title
 
 logger = logging.getLogger(__name__)
 
@@ -153,7 +154,7 @@ Rules:
 - ua_partners may be empty [] if no partner news appears in the feed. When populated, each item must name the exact partner from the tracked list. Only include items in an advertising/marketing technology context
 - Vibe.co override: any article from a Vibe.co source or mentioning Vibe.co must appear in competitive_intel.vibe_co regardless of its relevance score — do not omit it
 - If zero articles are relevant, still return valid JSON with empty lists and a summary explaining it was a quiet news day
-- Do not repeat stories that appeared in yesterday's briefing. If a story was covered yesterday, skip it unless there is a significant new development (new data, major follow-up, meaningfully changed situation)"""
+- Deduplication against recent briefings: skip any story whose topic or event was already covered in the last 14 days (see RECENT STORY HISTORY in the user message, if present). Include a follow-up story only if it contains a materially new development — new data, an announcement, a resolution, or a meaningfully changed situation. If included as a follow-up, label it: begin the summary field with "FOLLOW-UP:" and lead with exactly what is new compared to prior coverage."""
 
 
 def _format_articles(articles: list[dict]) -> str:
@@ -170,11 +171,15 @@ def _format_articles(articles: list[dict]) -> str:
     return "\n\n".join(lines)
 
 
-def _pre_filter(articles: list[dict], seen_urls: set[str] | None = None) -> list[dict]:
+def _pre_filter(
+    articles: list[dict],
+    seen_urls: set[str] | None = None,
+    seen_titles: set[str] | None = None,
+) -> list[dict]:
     """Keep articles that contain at least one relevance keyword, fall back to all if too few pass.
 
-    Vibe.co articles are always kept regardless of keyword match — the source name
-    or URL is sufficient to guarantee inclusion.
+    Vibe.co articles are always kept regardless of keyword match.
+    Drops articles whose URL or normalized title matches 30-day history.
     """
     kw_lower = [k.lower() for k in RELEVANCE_KEYWORDS]
 
@@ -192,21 +197,34 @@ def _pre_filter(articles: list[dict], seen_urls: set[str] | None = None) -> list
 
     filtered = [a for a in articles if _is_relevant(a)]
     logger.info(f"  Pre-filter: {len(filtered)}/{len(articles)} articles passed keyword relevance check")
-    # Fall back to all articles only if very few pass the filter
     if len(filtered) >= 5:
         candidates = filtered
     else:
         logger.info(f"  Pre-filter: fewer than 5 passed — falling back to all {len(articles)} articles")
         candidates = articles
-    # Strip articles already covered in yesterday's briefing
+
+    # Drop articles already covered in the last 30 days (URL match)
     if seen_urls:
         before = len(candidates)
         candidates = [a for a in candidates if a.get("url") not in seen_urls]
-        logger.info(f"  Dedup removed {before - len(candidates)} articles seen yesterday")
+        logger.info(f"  Dedup (URL): removed {before - len(candidates)} articles seen in last 30 days")
+
+    # Drop articles with a matching normalized title from the last 30 days
+    if seen_titles:
+        before = len(candidates)
+        candidates = [a for a in candidates if normalize_title(a.get("title", "")) not in seen_titles]
+        logger.info(f"  Dedup (title): removed {before - len(candidates)} articles with duplicate title")
+
     return candidates
 
 
-def _call_claude(articles: list[dict], client: anthropic.Anthropic, prev_headlines: list[str] | None = None, prev_exec_summary: str | None = None) -> dict:
+def _call_claude(
+    articles: list[dict],
+    client: anthropic.Anthropic,
+    prev_headlines: list[str] | None = None,
+    prev_exec_summary: str | None = None,
+    recent_story_context: list[str] | None = None,
+) -> dict:
     articles_text = _format_articles(articles)
     prev_context = ""
     if prev_headlines:
@@ -218,6 +236,13 @@ def _call_claude(articles: list[dict], client: anthropic.Anthropic, prev_headlin
             f"themes, stories, or framing in today's summary, even if the same stories appear in "
             f"today's feeds. Write today's summary from a fresh angle:\n"
             f"Yesterday's summary was: {prev_exec_summary}\n"
+        )
+    if recent_story_context:
+        ctx_list = "\n".join(f"- {line}" for line in recent_story_context)
+        prev_context += (
+            f"\n\nRECENT STORY HISTORY — events covered in the last 14 days "
+            f"(skip repeats unless materially new; if a follow-up, begin summary with "
+            f"\"FOLLOW-UP:\" and lead with what specifically changed):\n{ctx_list}\n"
         )
     user_msg = (
         f"Analyze these {len(articles)} articles published in the past 24 hours "
@@ -252,13 +277,20 @@ def _call_claude(articles: list[dict], client: anthropic.Anthropic, prev_headlin
     return json.loads(raw)
 
 
-def analyze_articles(articles: list[dict], seen_urls: set[str] | None = None, prev_headlines: list[str] | None = None, prev_exec_summary: str | None = None) -> dict:
+def analyze_articles(
+    articles: list[dict],
+    seen_urls: set[str] | None = None,
+    seen_titles: set[str] | None = None,
+    prev_headlines: list[str] | None = None,
+    prev_exec_summary: str | None = None,
+    recent_story_context: list[str] | None = None,
+) -> dict:
     client = anthropic.Anthropic(
         api_key=os.environ["ANTHROPIC_API_KEY"],
     )
 
-    # Pre-filter for relevance, deduplicate against yesterday, then cap at max batch size
-    filtered = _pre_filter(articles, seen_urls=seen_urls)
+    # Pre-filter for relevance, deduplicate against 30-day history, then cap at max batch size
+    filtered = _pre_filter(articles, seen_urls=seen_urls, seen_titles=seen_titles)
     if len(filtered) > MAX_ARTICLES_PER_CALL:
         logger.info(f"  Capping from {len(filtered)} to {MAX_ARTICLES_PER_CALL} articles")
         filtered = filtered[:MAX_ARTICLES_PER_CALL]
@@ -267,7 +299,12 @@ def analyze_articles(articles: list[dict], seen_urls: set[str] | None = None, pr
 
     for attempt in range(3):
         try:
-            return _call_claude(filtered, client, prev_headlines=prev_headlines, prev_exec_summary=prev_exec_summary)
+            return _call_claude(
+                filtered, client,
+                prev_headlines=prev_headlines,
+                prev_exec_summary=prev_exec_summary,
+                recent_story_context=recent_story_context,
+            )
         except json.JSONDecodeError as exc:
             logger.error(f"  JSON parse failed (attempt {attempt + 1}): {exc}")
             if attempt == 2:
