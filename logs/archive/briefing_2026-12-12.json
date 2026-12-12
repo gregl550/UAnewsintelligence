@@ -1,0 +1,169 @@
+{
+  "article_count": 67,
+  "briefing": {
+    "executive_summary": "Today's feed is dominated by entertainment, consumer tech, and non-advertising content with very limited CTV or ad tech signal. The most relevant items for Universal Ads touch on AI-driven creative production (Idomoo/Samsung's low-cost video ad tools signaling continued commoditization of CTV creative), agentic shopping's still-nascent scale (less than 1% of transactions), and Meta's heavy Q4 spend promoting its Muse AI agent despite stalled growth. UK OOH posted record 12.7% Q2 growth, a broader signal of advertiser confidence in premium video and non-search channels. No direct competitor news surfaced today across MNTN, Vibe.co, Tatari, Roku, Amazon, or NBCU.",
+    "key_themes": [
+      "AI creative production commoditization in CTV and streaming",
+      "Agentic shopping remains early-stage with minimal commercial scale",
+      "Advertiser diversification beyond search into premium video and OOH"
+    ],
+    "top_stories": [
+      {
+        "title": "Idomoo And Samsung Aim To Make Pricey Video Ad Production A Thing Of The Past",
+        "url": "https://www.adexchanger.com/ai/idomoo-and-samsung-want-to-make-pricey-video-ad-production-a-thing-of-the-past/",
+        "source": "AdExchanger",
+        "published": "2026-12-11",
+        "relevance_score": 4,
+        "categories": [
+          "advertiser_trends",
+          "partner_signals"
+        ],
+        "summary": "Idomoo and Samsung are partnering to bring AI-generated video ad production to streaming TV and DOOH, dramatically lowering the cost and speed of CTV creative. The piece notes that advertisers now have a wide array of cheap AI tools for generating streaming TV spots, reducing the production barrier that historically kept SMBs out of CTV.",
+        "ua_implications": "Creative cost has been a known barrier for SMB advertisers entering CTV. If AI production tools like Idomoo/Samsung become table stakes, Universal Ads should accelerate its own creative tooling partnerships (e.g., Waymark, Creatify, Canva) and market them prominently to SMB prospects as a differentiator \u2014 positioning UA as the platform that removes both the buying and creative barrier simultaneously.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "Agentic shopping accounted for a tiny percentage of sales in 2026. How big could it get in 2027?",
+        "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption?utm_source=&utm_medium=syndication&utm_campaign=feed",
+        "source": "Marketing Brew",
+        "published": "2026-12-11",
+        "relevance_score": 3,
+        "categories": [
+          "advertiser_trends"
+        ],
+        "summary": "Despite significant hype, agentic shopping remained a marginal commercial behavior in 2026 \u2014 Uber reported only 4 agent-booked rides and ~500 agent-placed food orders out of 320 million total weekly transactions. DoorDash similarly reported only 'several hundred' agentic orders since launch, signaling the category is very early.",
+        "ua_implications": "Brands and DTC advertisers banking on agentic commerce as a near-term channel shift should temper expectations. Universal Ads can position CTV as the proven performance channel for 2027 while agentic commerce matures \u2014 reinforcing outcome-based measurement and attribution as CTV's enduring advantage over experimental channels.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "Meta Is Spending Big to Market Muse. Growth Has Stalled Anyway",
+        "url": "https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/",
+        "source": "AdWeek",
+        "published": "2026-12-11",
+        "relevance_score": 3,
+        "categories": [
+          "social_media"
+        ],
+        "summary": "Meta has allocated nearly half of its Q4 advertising budget to promote Muse, its personal AI agent, as the company attempts to sustain early momentum that has since stalled. The heavy internal spend signals Meta views AI-native consumer products as strategically critical despite unproven ROI.",
+        "ua_implications": "Meta's internal AI-first pivot and stalled Muse growth suggest the platform is in an experimental phase that could distract from its core ad product investment. Universal Ads should watch whether Meta's ad platform efficiency or SMB tools deteriorate as internal resources shift \u2014 this could accelerate SMB budget migration toward CTV.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "Are agencies retaking control of programmatic just to hand it to AI agents?",
+        "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "source": "Digiday",
+        "published": "2026-12-11",
+        "relevance_score": 3,
+        "categories": [
+          "advertiser_trends"
+        ],
+        "summary": "Following the December 2026 Digiday Programmatic Marketing Summit, agencies including Butler/Till and Havas Media described evolving supply path optimization practices and the growing handoff of programmatic workflow decisions to AI agents. The central tension: brands are reclaiming control from ad tech intermediaries only to delegate it again to automated systems.",
+        "ua_implications": "As agentic media buying becomes a real workflow layer, Universal Ads' self-serve positioning must evolve to integrate cleanly into AI-assisted planning and buying tools used by agencies and sophisticated SMBs. UA should evaluate whether its API and reporting infrastructure is accessible to emerging agentic buying workflows before competitors build deeper integrations first.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "2026 in OOH: Record growth, smarter measurement and a great adventure",
+        "url": "https://uk.themedialeader.com/2026-in-ooh-record-growth-smarter-measurement-and-a-great-adventure/",
+        "source": "Mediatel News",
+        "published": "2026-12-11",
+        "relevance_score": 3,
+        "categories": [
+          "uk_market"
+        ],
+        "summary": "UK OOH delivered its highest-ever Q2 revenue growth at 12.7% YoY, with digital OOH up 14.6%, according to Outsmart/PwC data. The results mark a second consecutive quarter of double-digit growth, signaling strong UK advertiser confidence in premium, non-search video and display channels.",
+        "ua_implications": "Record UK OOH growth reflects a broader advertiser appetite for brand-safe, premium non-search channels \u2014 a sentiment Universal Ads can leverage in UK CTV conversations. The measurement maturation narrative in OOH mirrors CTV's trajectory and reinforces the case for outcome-based CTV investment to UK advertisers.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": [
+          "UK"
+        ]
+      }
+    ],
+    "competitive_intel": {
+      "landscape": "MNTN: no news today; Vibe.co: no news today; Tatari: no news today; Roku: no news today; Amazon: no news today; NBCU: no news today.",
+      "mntn": [],
+      "vibe_co": [],
+      "tatari": [],
+      "roku": [],
+      "amazon": [],
+      "nbcu": []
+    },
+    "ua_partners": [
+      {
+        "partner": "Canva",
+        "headline": "Canva Introduces Cora AI Agent to Unify Visual Suite Creation",
+        "insight": "FOLLOW-UP: This item was covered on 2026-12-10 and 2026-12-08 in prior briefings. The MediaBrief coverage is a republication of the same Cora AI agent launch with no new material detail \u2014 no new integrations, pricing, or UA partnership developments are present. No action required.",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Sbnc5T3I1X2phUGpJcnMySjV5alR5bHhlbWc4eFNTWEFnVW5ldzhXRklsNkJsdHJ0QUphaDRPTlZNZlplcUlZR05NS1E3S1JFVXRINnRtRU8?oc=5"
+      }
+    ],
+    "partner_signals": [],
+    "advertiser_trends": [
+      {
+        "insight": "Agentic shopping remained statistically negligible in 2026 \u2014 Uber logged only 4 agent-booked rides out of 320M weekly transactions. For DTC and performance advertisers, CTV remains the more proven performance channel heading into 2027 while agentic commerce infrastructure matures.",
+        "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption?utm_source=&utm_medium=syndication&utm_campaign=feed",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "insight": "Agency executives at the Digiday Programmatic Marketing Summit described handing supply path optimization decisions to AI agents, raising questions about whether agentic buying workflows will ultimately reduce or increase transparency in programmatic CTV buying.",
+        "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "insight": "Idomoo and Samsung's partnership on AI-generated video ad production for CTV and DOOH signals further commoditization of creative production costs \u2014 lowering the entry barrier for SMB advertisers entering streaming TV for the first time.",
+        "url": "https://www.adexchanger.com/ai/idomoo-and-samsung-want-to-make-pricey-video-ad-production-a-thing-of-the-past/",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "social_media": [
+      {
+        "insight": "Meta is deploying nearly half its Q4 ad budget to promote Muse, its personal AI agent, despite growth stalling \u2014 a signal that internal AI product priorities may be competing with Meta's core ad platform investment, potentially creating openings for SMB budget reallocation toward CTV.",
+        "url": "https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "uk_market": [
+      {
+        "insight": "UK OOH hit record Q2 growth of 12.7% YoY (DOOH up 14.6%), its second consecutive quarter of double-digit growth per Outsmart/PwC data \u2014 reflecting strong UK advertiser confidence in premium non-search channels that mirrors the CTV investment thesis.",
+        "url": "https://uk.themedialeader.com/2026-in-ooh-record-growth-smarter-measurement-and-a-great-adventure/",
+        "regions": [
+          "UK"
+        ]
+      },
+      {
+        "insight": "FAST and international cloud playout workflows remain fragmented across markets, with international buyers still early in procurement decisions according to TVTech \u2014 signaling CTV supply infrastructure expansion in international markets including the UK is still in early stages.",
+        "url": "https://www.tvtechnology.com/insights/opinion/playout-fast-and-cloud-workflows-where-international-buyers-really-are-in-their-decisions",
+        "regions": [
+          "UK"
+        ]
+      }
+    ],
+    "policy_regulation": [],
+    "market_signals": [],
+    "deals_signals": []
+  }
+}
