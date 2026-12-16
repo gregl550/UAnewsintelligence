@@ -1,89 +1,89 @@
 {
-  "article_count": 83,
+  "article_count": 79,
   "briefing": {
-    "executive_summary": "Ad tech consolidation is accelerating into 2027, with the Magnite-Yospace DAI deal previewing a buyer's market for M&A as smaller players face margin pressure \u2014 a structural shift that could reshape CTV inventory delivery and benefit premium direct-sold platforms like Universal Ads. On the advertiser side, 73% of advertisers plan to increase CTV spending in 2027 per a new Advertiser Perceptions study, with local advertisers facing rising expectations for measurable outcomes \u2014 a direct tailwind for Universal Ads' self-serve, performance-focused positioning. Tatari is actively courting health and wellness brands for Q5 and New Year campaigns, underscoring competitive pressure in a high-intent seasonal vertical. In the UK, Freely's new Ofcom EPG status signals tightening regulatory oversight of streaming platforms, while OOH hit a record Q3, suggesting continued multi-channel budget competition for streaming ad dollars.",
+    "executive_summary": "NBCUniversal made a significant pre-CES move today, unveiling new social ad-serving capabilities \u2014 extending buys onto YouTube and social platforms \u2014 and new targeting capabilities for advertisers, signaling that NBCU's enterprise ad suite is evolving in ways that could complement or compete with Universal Ads' own positioning. On the regulatory front, Google's $1B FTC settlement over children's privacy with AI products sets a high-water mark for consent enforcement that will ripple across all ad-tech stacks handling minors' data. The PMP shift is accelerating: Dentsu's iProspect projects PMPs will take 70% of programmatic spend for some clients in 2027, with CTV already the dominant PMP use case \u2014 a structural tailwind for premium inventory owners. In the UK, Ofcom has published new content codes requiring Netflix, Prime Video, and Disney+ to meet broadcast-equivalent standards, reshaping the regulatory landscape for streaming ad environments.",
     "key_themes": [
-      "Ad tech M&A consolidation accelerating into 2027",
-      "CTV investment growth driving higher performance expectations from local advertisers",
-      "Seasonal vertical competition intensifying in self-serve CTV (health & wellness Q5)"
+      "NBCU social ad expansion ahead of CES",
+      "PMP shift accelerating in programmatic CTV",
+      "Regulatory tightening on AI, children's privacy, and streaming content standards"
     ],
     "top_stories": [
       {
-        "title": "As CTV Investment Grows, The Stakes Are Getting Higher For Local Advertisers",
-        "url": "https://www.adexchanger.com/content-studio/as-ctv-investment-grows-the-stakes-are-getting-higher-for-local-advertisers/",
+        "title": "NBCUniversal Touts New Social Connections Ahead Of CES",
+        "url": "https://www.adexchanger.com/tv/nbcuniversal-touts-new-social-connections-ahead-of-ces/",
         "source": "AdExchanger",
-        "published": "2026-12-15",
+        "published": "2026-12-16",
         "relevance_score": 5,
+        "categories": [
+          "competitive_intelligence",
+          "partner_signals"
+        ],
+        "summary": "NBCUniversal previewed new ad-serving capabilities at a pre-CES event, extending its platform to include buys on YouTube and social platforms as part of a unified campaign offering. This signals NBCU One Platform is evolving beyond traditional TV inventory into cross-platform social distribution.",
+        "ua_implications": "NBCU One Platform expanding into social ad-serving creates a potential capability gap for Universal Ads \u2014 if enterprise advertisers can buy social and CTV in one NBCU workflow, Universal Ads' self-serve positioning as the accessible on-ramp to NBCU inventory could be squeezed. Universal Ads should accelerate any social + CTV cross-channel narrative and ensure SMB and DTC buyers understand what Universal Ads uniquely offers that One Platform's enterprise-only model does not.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "NBCUniversal Unveils New Targeting Capabilities for Advertisers",
+        "url": "https://www.adweek.com/media/nbcuniversal-unveils-new-targeting-capabilities-for-advertisers/",
+        "source": "AdWeek",
+        "published": "2026-12-16",
+        "relevance_score": 4,
+        "categories": [
+          "competitive_intelligence"
+        ],
+        "summary": "NBCU announced new targeting capabilities enabling advertisers to tap into its full 'fandom experience' via a single campaign buy, previewed ahead of CES 2027. The announcement broadens the appeal of NBCU's ad stack beyond traditional linear and streaming silos.",
+        "ua_implications": "NBCU's new targeting suite \u2014 announced simultaneously with the social extension \u2014 reinforces that the enterprise One Platform is building toward a unified buy that spans content, audience, and channel. Universal Ads should use CES as a moment to sharpen its own self-serve differentiation story, particularly around ease of access, SMB pricing, and performance measurement \u2014 areas where One Platform does not compete.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "Why Dentsu's iProspect sees PMPs taking 70% of programmatic spend for some clients",
+        "url": "https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients/",
+        "source": "Digiday",
+        "published": "2026-12-16",
+        "relevance_score": 4,
         "categories": [
           "advertiser_trends"
         ],
-        "summary": "A new 2027 Streaming TV Advertiser Outlook from Advertiser Perceptions finds 73% of advertisers plan to increase CTV spending next year. The piece emphasizes that local advertisers face rising expectations for measurable outcomes from their streaming investments, not just reach.",
-        "ua_implications": "This directly validates Universal Ads' performance-first positioning heading into 2027 budget season. UA should use the 73% figure in sales collateral and push outcome-based case studies specifically targeting local and SMB advertisers \u2014 the segment most underserved by enterprise CTV platforms \u2014 before Q1 planning locks in.",
+        "summary": "Dentsu's iProspect projects that PMPs will capture up to 70% of programmatic spend for some clients in 2027, flipping the current ratio where 65% still runs through the open exchange. CTV already dominates PMP activity, with sell-side decisioning accelerating the shift.",
+        "ua_implications": "This directional shift from open exchange to PMPs is a structural tailwind for premium CTV inventory like Universal Ads'. Universal Ads should be ready to offer PMP-style deal structures or curated private deals to agency buyers who are actively seeking to move spend off the open exchange \u2014 particularly mid-market agencies that may not qualify for NBCU One Platform's enterprise minimums.",
         "business_units": [
           "Platform Partnerships"
         ],
         "regions": []
       },
       {
-        "title": "Ad Tech Briefing: Ad tech consolidation in 2027 is shaping up to be a buyer's market",
-        "url": "https://digiday.com/media/ad-tech-briefing-ad-tech-consolidation-in-2027-is-shaping-up-to-be-a-buyers-market/",
-        "source": "Digiday",
-        "published": "2026-12-15",
-        "relevance_score": 4,
-        "categories": [
-          "deals_signals",
-          "industry_trends"
-        ],
-        "summary": "FOLLOW-UP: This piece extends coverage of the Magnite-Yospace acquisition by framing it as a bellwether for broader 2027 ad tech M&A, with established players seeking complementary tech while smaller companies face margin pressure. The Trade Desk is also reportedly eyeing acquisitions.",
-        "ua_implications": "Consolidation in the CTV ad stack \u2014 particularly Magnite adding dynamic ad insertion \u2014 could affect how programmatic CTV inventory is packaged and delivered. Universal Ads should assess whether DAI consolidation at the SSP layer creates pricing or inventory access risks, and whether strengthening direct publisher relationships (a UA advantage) becomes an even sharper differentiator.",
-        "business_units": [
-          "Platform Partnerships"
-        ],
-        "regions": []
-      },
-      {
-        "title": "How health and wellness brands get ahead with TV during Q5",
-        "url": "https://digiday.com/sponsored/how-health-and-wellness-brands-get-ahead-with-tv-during-q5/",
-        "source": "Digiday",
-        "published": "2026-12-15",
-        "relevance_score": 4,
-        "categories": [
-          "competitive_intel"
-        ],
-        "summary": "Tatari-sponsored content on Digiday targets health and wellness advertisers for Q5 and New Year resolution campaigns, citing MRI-Simmons data that 80% of US adults hold health-related resolutions for 2027. The piece positions CTV as the ideal channel to reach this high-intent seasonal audience.",
-        "ua_implications": "Tatari is actively using Q5 health and wellness as a content marketing wedge to acquire new CTV advertisers in a vertical with strong intent signals. Universal Ads should immediately deploy Q5 and New Year campaign messaging to its own health, wellness, fitness, and nutrition advertiser prospects \u2014 this is a time-sensitive acquisition window where UA's premium NBCUniversal health content (e.g., Today Show adjacency) is a differentiator Tatari cannot match.",
-        "business_units": [
-          "Platform Partnerships"
-        ],
-        "regions": []
-      },
-      {
-        "title": "AMC Global Media to Manage Lionsgate FAST Channels Ad Sales Inventory",
-        "url": "https://www.adweek.com/media/amc-global-media-to-manage-lionsgate-fast-channels-ad-sales-inventory/",
-        "source": "AdWeek",
-        "published": "2026-12-15",
+        "title": "Google to Pay Record $1 Billion to Settle Federal Case Over Violating Child Privacy Rule With AI Chatbot",
+        "url": "https://variety.com/2026/digital/news/google-to-pay-1-billion-ftc-child-privacy-ai-gemini-1236976882/",
+        "source": "Variety",
+        "published": "2026-12-16",
         "relevance_score": 3,
         "categories": [
-          "deals_signals"
+          "policy_regulation"
         ],
-        "summary": "AMC Global Media has struck a deal to manage ad sales inventory for Lionsgate's FAST channels, bringing the combined portfolio to 65 premium FAST offerings. The partnership consolidates ad sales representation for a significant block of streaming inventory.",
-        "ua_implications": "FAST channel inventory consolidation under premium media brands continues to aggregate competitive CTV supply. Universal Ads should track whether Lionsgate/AMC's combined 65-channel FAST footprint becomes available programmatically and whether it draws SMB advertiser budgets that could otherwise flow to Universal Ads' self-serve platform.",
+        "summary": "Google will pay $1 billion \u2014 the largest penalty ever under a federal child privacy statute \u2014 to settle FTC charges that it enabled its Gemini AI chatbot for children under 13 without clear parental consent. The case sets a new precedent for AI and data handling involving minors.",
+        "ua_implications": "The record settlement resets enforcement expectations across the ad-tech ecosystem. Universal Ads should audit any audience segment or targeting approach that could inadvertently reach under-13 users, and ensure its data partner integrations (LiveRamp, Experian, TransUnion) have child-safe guardrails documented. This is also a moment to reinforce trust with SMB advertisers who want brand-safe, compliant inventory.",
         "business_units": [
           "Platform Partnerships"
         ],
         "regions": []
       },
       {
-        "title": "Freely becomes Regulated EPG",
-        "url": "https://www.advanced-television.com/2026/12/15/freely-becomes-regulated-epg/",
+        "title": "Ofcom sets new standards for streamers",
+        "url": "https://www.advanced-television.com/2026/12/16/ofcom-sets-new-standards-for-streamers/",
         "source": "Advanced Television",
-        "published": "2026-12-15",
+        "published": "2026-12-16",
         "relevance_score": 3,
         "categories": [
           "uk_market"
         ],
-        "summary": "Freely, Everyone TV's free live and on-demand streaming platform, has officially gained Regulated EPG status under Ofcom's framework. The move brings Freely fully within UK broadcast regulatory standards as free TV continues its migration online.",
-        "ua_implications": "Ofcom's extension of EPG regulation to streaming platforms like Freely signals tightening UK content and advertising standards for free-to-air streaming \u2014 a trend worth watching for any future UK expansion of Universal Ads' self-serve CTV model.",
+        "summary": "Ofcom has published new Codes requiring major streaming services including Netflix, Prime Video, and Disney+ to meet TV-equivalent content standards and accessibility requirements for the first time. This brings streamers under regulatory obligations previously applied only to traditional broadcasters.",
+        "ua_implications": "Increased content regulation on streaming platforms in the UK raises the floor for ad environment quality and brand safety, which benefits premium inventory sellers. Universal Ads should track whether NBCU's UK-distributed content (via Peacock or partner publishers) is affected, and use this as a proof point for brand-safe premium CTV environments in any UK expansion conversations.",
         "business_units": [
           "Platform Partnerships"
         ],
@@ -93,120 +93,137 @@
       }
     ],
     "competitive_intel": {
-      "landscape": "MNTN: no new news today; Vibe.co: no news today; Tatari: 1 item (sponsored Q5 health & wellness content on Digiday); Roku, Amazon, NBCU: no news today.",
+      "landscape": "MNTN: no news today; Vibe.co: no news today; Tatari: no news today; Roku: 1 item (ITV/Index Exchange follow-up); Amazon: no news today; NBCU: 2 items (pre-CES social ad expansion and new targeting capabilities).",
       "mntn": [],
       "vibe_co": [],
-      "tatari": [
+      "tatari": [],
+      "roku": [
         {
-          "insight": "Tatari published a sponsored piece on Digiday targeting health and wellness brands for Q5 CTV campaigns, leveraging MRI-Simmons data showing 80% of US adults hold health-related New Year's resolutions. This is a direct content marketing play to capture seasonal advertiser demand in a high-intent vertical \u2014 Universal Ads should counter with its own Q5 health/wellness pitch highlighting premium NBCUniversal inventory (Today Show, E!, health-adjacent lifestyle content) that Tatari's publisher network cannot replicate.",
-          "url": "https://digiday.com/sponsored/how-health-and-wellness-brands-get-ahead-with-tv-during-q5/",
+          "insight": "FOLLOW-UP: A ChannelLife UK report confirms ITV has formally appointed Index Exchange for streaming ad sales \u2014 a follow-up to the previously covered ITV/Roku/Index Exchange programmatic partnership. This item adds confirmation that Index Exchange is handling ITV's streaming ad sales infrastructure, not just a loose partnership, deepening programmatic pipes for UK CTV inventory outside of Roku's direct monetization. Universal Ads should track whether ITV inventory becomes more accessible via programmatic channels that UA's partner publishers or DSP integrations could tap.",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVVhENWVaMFU5MXFaUG11dzBJa0ZmbWtEcjJTSjFGbHprYnA4djBOdmxCakdjNmZoeDJBMk50UVRoWlRzOWp4ZmRTS1lQYTJzMVRXdEJvMGQ1X2dQcXB4SWZPSG82SGRpZUFDSl83Ym9ZSVdZZHJQbTY5aW5IS1BhQmVJdXhqaFk5cWc",
+          "business_units": [
+            "Platform Partnerships"
+          ],
+          "regions": [
+            "UK"
+          ]
+        }
+      ],
+      "amazon": [],
+      "nbcu": [
+        {
+          "insight": "NBCUniversal previewed new social ad-serving capabilities at a pre-CES event, extending One Platform to enable advertisers to buy across NBCU's full fandom experience including YouTube and social platforms in a single campaign. This elevates NBCU's enterprise offering into cross-channel territory that was previously fragmented. Universal Ads should distinguish its self-serve, SMB-accessible positioning clearly from One Platform's enterprise-only model \u2014 especially as NBCU expands its surface area and may attract mid-market advertisers upmarket into the enterprise stack.",
+          "url": "https://www.adexchanger.com/tv/nbcuniversal-touts-new-social-connections-ahead-of-ces/",
+          "business_units": [
+            "Platform Partnerships"
+          ],
+          "regions": []
+        },
+        {
+          "insight": "NBCU also unveiled new targeting capabilities enabling a 'full fandom experience' via a single campaign buy, announced simultaneously with the social extension as part of a coordinated pre-CES push. The bundled announcements suggest NBCU is building toward a compelling one-stop buy for large advertisers. Universal Ads should ensure its CES messaging highlights the self-serve speed, flexibility, and performance measurement advantages that enterprise-locked platforms like One Platform cannot easily replicate for smaller or faster-moving advertisers.",
+          "url": "https://www.adweek.com/media/nbcuniversal-unveils-new-targeting-capabilities-for-advertisers/",
           "business_units": [
             "Platform Partnerships"
           ],
           "regions": []
         }
-      ],
-      "roku": [],
-      "amazon": [],
-      "nbcu": []
+      ]
     },
     "ua_partners": [
       {
         "partner": "Canva",
-        "headline": "Canva Wins Digiday AI Award for Creative Accessibility",
-        "insight": "Canva was recognized among 2026 Digiday AI Awards winners, reinforcing its position as a leading AI-powered creative tool. For Universal Ads, Canva's growing AI creative credibility strengthens the case for its integration in UA's ad creation workflow, particularly for SMB advertisers who need fast, low-cost video and display asset production.",
-        "url": "https://digiday.com/announcement/awards/cisco-canva-and-copyleaks-are-among-this-years-digiday-ai-awards-winners/"
+        "headline": "Canva Expands Dream Lab With AI Video, Image and Audio Generation Models",
+        "insight": "Canva's Dream Lab expansion adds AI video and audio generation to its creative suite, directly enhancing the creative production capabilities available to Universal Ads advertisers who use Canva for CTV ad creative. This lowers the barrier further for SMB advertisers to produce TV-quality video assets without agency support.",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQWtxVk03U1Zzb0s2djVuVWlDMlZscjVjQ3FZNnRUNFg0eHZqWVRrN08xZm11QnZhdFFTNWFPbUJtejJTcFVQNjN1V0tiU1FHeWpEX0VHSXpnLVJFVW5KcUlnOEg2cmZfaU5QVUJ0elpzbjVyS3ZDTmhTR1U4RWNfY3lEVU83Wmt4TE9OV016QzdJY2tfUk1iMDE5eVdieGtNT29DRDBvYlExbEtBeEl6bDdGWUZ0d2x4Z3V4VkZfQWcxUdIBxwFBVV95cUxOUHJablpiZzFCX1dNU2daaFBkMUVZNWNGVU1pYjZnVFc1aGs2cVlUTFF5Mk1hbW5ROEFCTnFQWWRDZ2Z3eTRWWGYwRldnTUJYaHB2UjdWWlc3NE9UVFZJZnVWd192a1VwMWhjTGwwZTlwUkdFOTdyTFBKUkFUMmJESzJ6ckphcS15d0ZfckpTcEFHSkdtM2RHemZ1RFVpLUNlcDVnQ1RnaWdpOFdUbllHRkEyRkVIMEZSSld4VE9DMHRBc1Z3Uk1B"
       },
       {
         "partner": "Klaviyo",
-        "headline": "Klaviyo Names First Authorised Reseller in South Africa",
-        "insight": "Klaviyo's international channel expansion via its first authorized reseller in South Africa signals continued global growth. While not directly relevant to UA's US CTV focus, it confirms Klaviyo's reseller program is maturing \u2014 worth watching as Klaviyo's customer base grows internationally, potentially increasing the DTC/e-commerce advertiser pool that UA could reach.",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObGVEZDVPMG1kNVBNZVhNZ0RxcHlJd0pYNnZ1RzFNcWZNMDhPZW9PcnU1eC1OQVBCMHVtRm42VnYyWC1LRkd0SlRzUUdBZWVoV19mTEU3aTVLRHRSVTFlNTBacmFDOFhDX0l6WU9kMkRzVmxXTG1BeHJTUXd0b0xpTWF0VEhZT3N4ODlEUEo5RTl2Ry1BbThRaTcxZndMWkZuREwxMkxrUlJIYk4wT2kzOHNFTkhZUHJj"
+        "headline": "Klaviyo Executives to Present at Citi and Goldman Sachs Investment Conferences",
+        "insight": "Klaviyo leadership presenting at major Wall Street conferences signals continued investor interest following the company's strong 2026 performance. For Universal Ads, Klaviyo's growing financial credibility reinforces the value of its partnership as a CRM and email trigger layer for CTV retargeting campaigns targeting DTC brands.",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTnlmMUxsTnBUOGNrVFZNMWtiREhQTG9NSGgydlpaRXRncjFhS0QzdWhZZU80Z3l0TzFJVm52SUdwb0NKbWlhdHNQYXhUcUZaQlpSWThPWWphZC0wYkxYMG9VNHBLcFdYZExRTHpJWm9lQ3V4blBYZzc1eHcyRWZRYmlUVEZlam1XSk5rUm01MGVkbzFnWjcweEVEMTQzT2FQWXdhTUpTTW1LQ294LWhDME5n"
       }
     ],
-    "partner_signals": [
-      {
-        "insight": "Comscore expanded its integration with ShowSeeker's Pilot platform, bringing full Persons data including Time-Shifted and Pulse measurement into local TV campaign management. This deepens Comscore's footprint in local TV planning \u2014 relevant context for Universal Ads as measurement interoperability across local and national CTV becomes a key buying consideration.",
-        "url": "https://www.advanced-television.com/2026/12/16/comscore-showseeker-expand-integration/",
-        "business_units": [
-          "Platform Partnerships"
-        ],
-        "regions": []
-      }
-    ],
+    "partner_signals": [],
     "advertiser_trends": [
       {
-        "insight": "COMvergence reports total global media spend reached $511bn in 2026, up 6.8% YoY, with Omnicom (post-IPG Mediabrands integration) holding 15% of the global market at $76.9bn in billings \u2014 but Publicis outpaced it on growth rate. Holding group consolidation is shifting media buying power, which could affect how self-serve platforms like Universal Ads interact with agency-controlled budgets.",
-        "url": "https://uk.themedialeader.com/omnicom-tops-global-billings-ranking-but-growth-outpaced-by-publicis/",
+        "insight": "Dentsu's iProspect projects PMPs will capture up to 70% of programmatic spend for some clients in 2027, flipping from a current 65/35 open-exchange/PMP split. CTV already dominates PMP activity, and sell-side decisioning is accelerating the shift. This signals agencies are aggressively moving premium CTV spend into curated, controlled buying environments \u2014 directly validating the premium, direct-access model that Universal Ads offers.",
+        "url": "https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients/",
         "business_units": [
           "Platform Partnerships"
         ],
         "regions": []
       },
       {
-        "insight": "Spain's OTT Barometer finds 32.3% of Spanish viewers now watch linear TV content via streaming platforms, adding to the global evidence base that traditional broadcast audiences are migrating to CTV. This trend reinforces the strategic rationale for Universal Ads' NBCUniversal content being delivered via streaming ad products.",
-        "url": "https://www.advanced-television.com/2026/12/16/spain-streaming-platforms-reshape-traditional-tv-viewing-habits/",
+        "insight": "Marketers are hitting an effectiveness ceiling with creator-led ad production, according to Digiday. While influencer-produced video is the fastest-growing creative category, the native social visual language that makes it compelling for social feeds limits its usefulness in premium video environments like CTV. This reinforces the case for Universal Ads to position its creative partner ecosystem (Waymark, Spaceback, Creatify) as the bridge between creator authenticity and CTV-ready production quality.",
+        "url": "https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/",
         "business_units": [
           "Platform Partnerships"
         ],
         "regions": []
       },
       {
-        "insight": "AdExchanger highlights that targeting Hispanic TV viewers by last name is an increasingly inadequate proxy, with CTV publishers including TelevisaUnivision pivoting to agentic advertising approaches for multicultural audience targeting in 2027. Universal Ads should assess whether its own audience targeting tools offer credible alternatives to surname-based Hispanic segmentation.",
-        "url": "https://www.adexchanger.com/streamlined/last-names-are-a-bad-way-to-find-hispanic-tv-viewers/",
+        "insight": "WPP Production's global CEO Richard Glasson discusses in Digiday's Future of TV Briefing how generative AI is materially reducing campaign production costs and timelines. While the specific figures are paywalled, the signal is clear: AI is compressing the cost barrier to producing TV-quality creative, which benefits SMB and DTC advertisers on self-serve CTV platforms where creative production has historically been a friction point.",
+        "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-qa-with-wpp-productions-richard-glasson-on-how-much-ai-is-really-taking-out-of-production-costs/",
         "business_units": [
           "Platform Partnerships"
         ],
         "regions": []
       }
     ],
-    "social_media": [],
+    "social_media": [
+      {
+        "insight": "Creator marketing is going programmatic: Launchpoint, a new platform profiled by AdExchanger, automates content review and brand-creator matching at scale. As programmatic creator buying matures, it could redirect performance budgets away from CTV and toward social \u2014 or alternatively create a new upstream signal layer that informs CTV targeting. Universal Ads should watch whether programmatic creator platforms begin offering CTV extensions, which would create a new competitive surface.",
+        "url": "https://www.adexchanger.com/marketers/what-happens-when-creator-marketing-goes-programmatic/",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
     "uk_market": [
       {
-        "insight": "Freely, Everyone TV's free streaming platform, has gained Regulated EPG status under Ofcom, bringing it fully within UK broadcast regulatory standards. This formalizes Freely's position in the regulated UK streaming landscape and signals Ofcom's intent to extend broadcast-equivalent governance to free online TV platforms.",
-        "url": "https://www.advanced-television.com/2026/12/15/freely-becomes-regulated-epg/",
+        "insight": "Ofcom has published new regulatory Codes requiring Netflix, Prime Video, Disney+, and other major streaming services to meet TV-equivalent content standards and accessibility obligations for the first time. The move levels the regulatory playing field between streaming and traditional broadcasters in the UK, raising the quality floor for ad environments on regulated streaming platforms.",
+        "url": "https://www.advanced-television.com/2026/12/16/ofcom-sets-new-standards-for-streamers/",
         "regions": [
           "UK"
         ]
       },
       {
-        "insight": "UK OOH advertising hit a record Q3 with \u00a3393.2m revenue (+4.5% YoY), driven by 5.1% growth in digital OOH which now accounts for 67.1% of total OOH revenue. Strong OOH performance suggests UK advertisers are maintaining multi-channel spend \u2014 a contextual signal for how streaming/CTV must compete for the same brand budgets.",
-        "url": "https://uk.themedialeader.com/uk-ooh-records-biggest-ever-q3/",
+        "insight": "Samsung TV Plus and LFP Media have launched Ligue 1 TV as a dedicated FAST channel in the UK and Ireland, bringing French football to free ad-supported streaming. This expands Samsung TV Plus's UK sports FAST footprint and signals continued growth in ad-supported sports content as a CTV inventory category in the UK market.",
+        "url": "https://www.advanced-television.com/2026/12/16/ligue-1-tv-fast-channel-on-samsung-tv-plus-in-uk/",
         "regions": [
           "UK"
         ]
       },
       {
-        "insight": "Global's Outcomes measurement tool, now 6 months old, finds OOH contributed an average 27.9% of total advertising uplift across 45 brands \u2014 challenging the assumption OOH is primarily a brand-building channel and positioning it as a performance medium. This measurement narrative directly competes with CTV's performance positioning in UK media plans.",
-        "url": "https://uk.themedialeader.com/outcomes-at-6-months-old-what-has-global-learned-about-ooh-effectiveness/",
+        "insight": "The Connected TV World Summit has announced its 2027 advisory board and agenda themes, focusing on how premium TV wins the attention war against short-form and creator content, and how to serve younger audiences without undermining premium TV economics. The event signals that UK CTV industry leaders see audience strategy and distribution partnerships as the central challenges of 2027.",
+        "url": "https://uk.themedialeader.com/connected-tv-world-summit-announces-advisory-board-and-themes/",
         "regions": [
           "UK"
         ]
       }
     ],
-    "policy_regulation": [],
+    "policy_regulation": [
+      {
+        "insight": "Google will pay a record $1 billion FTC settlement for enabling its Gemini AI chatbot for children under 13 without parental consent \u2014 the largest penalty ever under a federal child privacy statute. The case establishes a new enforcement benchmark for AI products and data handling involving minors, with direct implications for any ad-tech platform using AI-driven targeting or personalization that could reach child audiences.",
+        "url": "https://variety.com/2026/digital/news/google-to-pay-1-billion-ftc-child-privacy-ai-gemini-1236976882/"
+      }
+    ],
     "market_signals": [
       {
-        "company": "Global Agency Market (COMvergence)",
-        "headline": "Global Media Spend Hits $511bn in 2026, Up 6.8% YoY; Omnicom Leads at $76.9bn Post-IPG Integration",
-        "metric": "$511bn total global media spend, +6.8% YoY",
-        "url": "https://uk.themedialeader.com/omnicom-tops-global-billings-ranking-but-growth-outpaced-by-publicis/"
+        "company": "AppLovin",
+        "headline": "AppLovin Makes $1.5B Bid for Criteo in Accelerating Ad-Tech Consolidation",
+        "metric": "$1.5B bid for Criteo \u2014 targets first-party data and market access, not legacy tech",
+        "url": "https://www.adweek.com/media/in-applovins-15b-criteo-bid-adtechs-clearance-sale-continues/"
       }
     ],
     "deals_signals": [
       {
-        "date": "Dec 15",
-        "type": "partnership",
-        "parties": "AMC Global Media + Lionsgate FAST Channels",
-        "summary": "AMC Global Media will manage ad sales inventory for Lionsgate's FAST channels, creating a combined portfolio of 65 premium FAST offerings.",
-        "url": "https://www.adweek.com/media/amc-global-media-to-manage-lionsgate-fast-channels-ad-sales-inventory/"
-      },
-      {
-        "date": "Dec 15",
-        "type": "partnership",
-        "parties": "Comscore + ShowSeeker (Pilot platform)",
-        "summary": "Comscore expanded integration with ShowSeeker's Pilot brings full Persons measurement data into local TV campaign management workflows.",
-        "url": "https://www.advanced-television.com/2026/12/16/comscore-showseeker-expand-integration/"
+        "date": "Dec 16",
+        "type": "acquisition",
+        "parties": "AppLovin bids for Criteo",
+        "summary": "AppLovin has made a $1.5B bid for Criteo, targeting its first-party data assets and market access rather than legacy ad-tech infrastructure, as ad-tech consolidation accelerates heading into 2027.",
+        "url": "https://www.adweek.com/media/in-applovins-15b-criteo-bid-adtechs-clearance-sale-continues/"
       }
     ]
   }
