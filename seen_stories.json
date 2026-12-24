@@ -13789,6 +13789,41 @@
       "normalized_title": "the-fcc-is-moving-to-fast-track-spectrum-licensing-for-recurring-public-events-a-procedural-change",
       "event_key": "the-fcc-moving-fast-track",
       "headline": ""
+    },
+    {
+      "date_sent": "2026-12-24",
+      "url": "https://www.tvtechnology.com/insights/opinion/fast-isnt-cheap-reach-its-an-attention-channel-hiding-in-plain-sight",
+      "normalized_title": "fast-isn-t-cheap-reach-it-s-an-attention-channel-hiding-in-plain-sight",
+      "event_key": "fast-isn-cheap-reach-attention",
+      "headline": "FAST Isn't Cheap Reach. It's an Attention Channel Hiding in Plain Sight"
+    },
+    {
+      "date_sent": "2026-12-24",
+      "url": "https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/",
+      "normalized_title": "all-i-want-for-christmas-is-parental-control-over-streaming-ads",
+      "event_key": "all-want-for-christmas-parental",
+      "headline": "All I Want for Christmas Is Parental Control Over Streaming Ads"
+    },
+    {
+      "date_sent": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02bXRiVkM1bDhSTUpQT2Yxb0Z4QnJ4a2VsR21uTWFYc3M4QkxidU9xNHU1WnREUnUxS0NUcGwyRno5aGowUmliZ0J5bjl2eUVmUkNMMEtnNDRhRmJJckE?oc=5",
+      "normalized_title": "a-vibe-co-sourced-feed-item-surfaced-the-december-24th-marketing-brew-daily-newsletter-digest-no-s",
+      "event_key": "vibe-sourced-feed-item-surfaced",
+      "headline": ""
+    },
+    {
+      "date_sent": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZUXp1R182VkZ0eWFBTzl6bDR2OWRvZXdhcHhLc2lzTFduYVBrbzdOZG5Xbk9WN0hrSWtOSWN4SUZucko5ai1BTHYyejdPSHYxc3BhM2ZEaWNFZktwSE11ekhvVk83c1FqMEx0NWtYbXUxMWMx?oc=5",
+      "normalized_title": "a-second-vibe-co-sourced-item-covers-a-story-about-small-retailers-in-india-accessing-smart-tv-adver",
+      "event_key": "second-vibe-sourced-item-covers",
+      "headline": ""
+    },
+    {
+      "date_sent": "2026-12-24",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "normalized_title": "a-dutch-court-ordered-meta-to-halt-smart-glasses-sales-in-the-netherlands-citing-gdpr-violations-re",
+      "event_key": "dutch-court-ordered-meta-halt",
+      "headline": ""
     }
   ]
 }

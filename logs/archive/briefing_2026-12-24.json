@@ -1,0 +1,102 @@
+{
+  "article_count": 48,
+  "briefing": {
+    "executive_summary": "Today's feed is extremely light due to the Christmas Eve holiday, with no meaningful CTV, ad tech, or streaming advertising stories published. The two Vibe.co-sourced feed items surfaced this cycle are low-relevance \u2014 one covers a Marketing Brew newsletter digest and the other discusses hyperlocal smart TV advertising in India \u2014 neither containing material competitive developments. FAST channel attention quality emerges as a minor editorial theme worth watching as inventory positioning conversations evolve into 2027. The AdExchanger opinion piece on streaming ad parental controls touches on the persistent transparency and privacy gap in programmatic streaming, a governance area Universal Ads should stay ahead of heading into the new year.",
+    "key_themes": [
+      "Holiday news drought \u2014 minimal ad tech or CTV publishing activity on Christmas Eve",
+      "FAST channel reframing from cheap reach to attention-quality inventory",
+      "Streaming ad transparency and parental controls as an emerging consumer trust issue"
+    ],
+    "top_stories": [
+      {
+        "title": "FAST Isn't Cheap Reach. It's an Attention Channel Hiding in Plain Sight",
+        "url": "https://www.tvtechnology.com/insights/opinion/fast-isnt-cheap-reach-its-an-attention-channel-hiding-in-plain-sight",
+        "source": "TVTech",
+        "published": "2026-12-24",
+        "relevance_score": 3,
+        "categories": [
+          "advertiser_trends"
+        ],
+        "summary": "An opinion piece argues that FAST channels should be reframed from low-cost reach vehicles to high-attention environments, suggesting that the perception of FAST as remnant inventory undersells its engagement quality. The piece challenges buyers and sellers to rethink how FAST fits into performance and brand campaigns.",
+        "ua_implications": "Universal Ads' publisher mix includes FAST-adjacent inventory; this narrative shift is an opportunity to proactively reposition FAST inventory in UA sales materials and self-serve onboarding flows as an attention-quality channel \u2014 not a discount option \u2014 particularly for DTC and SMB advertisers who may be anchoring on CPM price rather than attention metrics.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "All I Want for Christmas Is Parental Control Over Streaming Ads",
+        "url": "https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/",
+        "source": "AdExchanger",
+        "published": "2026-12-24",
+        "relevance_score": 3,
+        "categories": [
+          "policy_regulation"
+        ],
+        "summary": "An AdExchanger opinion piece calls for greater advertiser and consumer controls around streaming ad targeting, citing the lack of unified privacy standards, measurement transparency, and content adjacency safeguards as ongoing failures in the programmatic streaming ecosystem. The author frames these as structural issues that the industry has repeatedly deferred.",
+        "ua_implications": "As a premium, publisher-backed self-serve platform, Universal Ads can differentiate on brand safety and targeting transparency \u2014 especially against open programmatic pipes. UA should ensure its self-serve UI surfaces clear targeting controls and content adjacency settings, which would directly address the concerns this piece raises and serve as a trust-building point with SMB advertisers less familiar with programmatic risk.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "competitive_intel": {
+      "landscape": "MNTN: no news today; Vibe.co: 2 feed items surfaced, both low-relevance (Marketing Brew digest and India hyperlocal smart TV piece); Tatari, Roku, Amazon, NBCU: no news today.",
+      "mntn": [],
+      "vibe_co": [
+        {
+          "insight": "A Vibe.co-sourced feed item surfaced the December 24th Marketing Brew daily newsletter digest \u2014 no specific Vibe.co product news or competitive development is contained within. This appears to be a feed artifact from the Vibe.co news monitoring source rather than a substantive competitive signal.",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02bXRiVkM1bDhSTUpQT2Yxb0Z4QnJ4a2VsR21uTWFYc3M4QkxidU9xNHU1WnREUnUxS0NUcGwyRno5aGowUmliZ0J5bjl2eUVmUkNMMEtnNDRhRmJJckE?oc=5",
+          "business_units": [
+            "Platform Partnerships"
+          ],
+          "regions": []
+        },
+        {
+          "insight": "A second Vibe.co-sourced item covers a story about small retailers in India accessing smart TV advertising for as little as Rs. 999/day (~$12 USD). While the geographic market is irrelevant to Universal Ads' US focus, the story reinforces the broader self-serve CTV democratization trend that Vibe.co is associated with globally \u2014 the narrative of ultra-low-barrier TV advertising for micro-SMBs is consistent with Vibe's brand positioning.",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZUXp1R182VkZ0eWFBTzl6bDR2OWRvZXdhcHhLc2lzTFduYVBrbzdOZG5Xbk9WN0hrSWtOSWN4SUZucko5ai1BTHYyejdPSHYxc3BhM2ZEaWNFZktwSE11ekhvVk83c1FqMEx0NWtYbXUxMWMx?oc=5",
+          "business_units": [
+            "Platform Partnerships"
+          ],
+          "regions": []
+        }
+      ],
+      "tatari": [],
+      "roku": [],
+      "amazon": [],
+      "nbcu": []
+    },
+    "ua_partners": [],
+    "partner_signals": [],
+    "advertiser_trends": [
+      {
+        "insight": "FAST channels are being reframed by industry commentators as high-attention environments rather than cheap remnant reach, potentially shifting how performance advertisers evaluate FAST inventory in their media mix.",
+        "url": "https://www.tvtechnology.com/insights/opinion/fast-isnt-cheap-reach-its-an-attention-channel-hiding-in-plain-sight",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "social_media": [
+      {
+        "insight": "A Dutch court ordered Meta to halt smart glasses sales in the Netherlands, citing GDPR violations related to facial recognition and camera footage processing \u2014 a reminder that hardware-driven data collection faces escalating EU privacy enforcement that could ripple into Meta's broader ad targeting and data infrastructure.",
+        "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "uk_market": [],
+    "policy_regulation": [
+      {
+        "insight": "An AdExchanger Christmas Eve opinion piece calls out the streaming ad industry's ongoing failure to implement consumer-facing transparency tools \u2014 including parental controls over ad targeting \u2014 framing it as a structural credibility problem for programmatic streaming that could invite regulatory attention in 2027.",
+        "url": "https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/"
+      }
+    ],
+    "market_signals": [],
+    "deals_signals": []
+  }
+}
