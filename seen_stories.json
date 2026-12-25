@@ -13824,6 +13824,27 @@
       "normalized_title": "a-dutch-court-ordered-meta-to-halt-smart-glasses-sales-in-the-netherlands-citing-gdpr-violations-re",
       "event_key": "dutch-court-ordered-meta-halt",
       "headline": ""
+    },
+    {
+      "date_sent": "2026-12-25",
+      "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/",
+      "normalized_title": "as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027",
+      "event_key": "amazon-towers-retail-media-walmart",
+      "headline": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027"
+    },
+    {
+      "date_sent": "2026-12-25",
+      "url": "https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/",
+      "normalized_title": "the-creator-economy-s-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling",
+      "event_key": "the-creator-economy-hot-takes",
+      "headline": "The creator economy's 2027 hot takes: less engagement, more creativity and longer-form storytelling"
+    },
+    {
+      "date_sent": "2026-12-25",
+      "url": "https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135/",
+      "normalized_title": "peacock-s-the-traitors-season-premiere-and-ariana-grande-concert-film-to-get-special-airings-on-nbc",
+      "event_key": "peacock-the-traitors-season-premiere",
+      "headline": "Peacock's 'The Traitors' Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC"
     }
   ]
 }

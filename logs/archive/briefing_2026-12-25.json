@@ -1,0 +1,98 @@
+{
+  "article_count": 31,
+  "briefing": {
+    "executive_summary": "Today's feed is dominated by Christmas Day entertainment content \u2014 Harry Potter HBO premiere coverage, box office results, and holiday streaming programming \u2014 with virtually no CTV advertising, ad tech, or programmatic news published. The one substantive story is Digiday's retail media piece detailing Walmart's accelerating ad tech ambitions, with $6.4B in global ad spend up 46% YoY, positioning Walmart as a credible challenger to Amazon's $68B retail media empire heading into 2027. The creator economy outlook piece signals a shift toward longer-form storytelling and reduced engagement-chasing, which has downstream implications for how brands allocate budgets across CTV and social. All tracked competitors \u2014 MNTN, Vibe.co, Tatari, Roku, Amazon, and NBCU \u2014 were quiet on Christmas Day.",
+    "key_themes": [
+      "Walmart retail media acceleration toward Amazon parity",
+      "Creator economy pivoting to longer-form and creativity over engagement metrics",
+      "Christmas Day streaming activation \u2014 Peacock/NBC cross-platform content strategy"
+    ],
+    "top_stories": [
+      {
+        "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
+        "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/",
+        "source": "Digiday",
+        "published": "2026-12-25",
+        "relevance_score": 4,
+        "categories": [
+          "advertiser_trends",
+          "competitive_intelligence"
+        ],
+        "summary": "Walmart has officially become the second-largest U.S. retail media network per WARC, with global ad spend reaching $6.4B (up 46% YoY) and U.S. investment at $6B (up ~25%). While Amazon still dominates at $68B in annual ad revenue, Walmart is building out a more sophisticated ad tech stack for 2027, narrowing the capability gap. This follows Walmart's recent CTV push via Vibe.co's SellCord partnership targeting Walmart brands.",
+        "ua_implications": "Walmart's growing retail media infrastructure makes it an increasingly meaningful CTV demand channel \u2014 Universal Ads should ensure Walmart advertisers and Walmart-adjacent DTC brands are targetable within the platform. Given Vibe.co's direct SellCord/Walmart partnership (covered last week), Universal Ads should proactively develop a retail media on-ramp story for Walmart brand advertisers before Vibe.co owns that positioning.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "The creator economy's 2027 hot takes: less engagement, more creativity and longer-form storytelling",
+        "url": "https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/",
+        "source": "Digiday",
+        "published": "2026-12-25",
+        "relevance_score": 3,
+        "categories": [
+          "social_media",
+          "advertiser_trends"
+        ],
+        "summary": "Creator economy leaders heading into 2027 are deprioritizing engagement metrics in favor of creativity and longer-form content, with Q1 budgets already reflecting this shift. Experts surveyed by Digiday point to platforms still building infrastructure to support creator growth, and brands rethinking what effective creator marketing looks like. The shift toward longer-form aligns with CTV's natural content adjacency strengths.",
+        "ua_implications": "As creators move toward longer-form storytelling, the lines between creator content and premium streaming inventory continue to blur \u2014 Universal Ads should explore creator-adjacent CTV formats or sponsorship products that capture brand budgets migrating from short-form social toward more immersive video environments.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "Peacock's 'The Traitors' Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC",
+        "url": "https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135/",
+        "source": "Variety",
+        "published": "2026-12-24",
+        "relevance_score": 3,
+        "categories": [
+          "industry_trends"
+        ],
+        "summary": "NBC will air Ariana Grande's 'The Eternal Sunshine Tour' concert film (currently on Peacock) and the Season 5 premiere of 'The Traitors' as linear broadcast events next month. The dual-platform strategy drives Peacock subscriber awareness through NBC's mass reach, reinforcing the NBCU flywheel between broadcast and streaming.",
+        "ua_implications": "High-profile Peacock-to-NBC cross-promotions like this generate concentrated viewing spikes on both platforms \u2014 Universal Ads should ensure advertisers targeting entertainment and music audiences are aware of inventory availability around these tentpole simulcast moments, particularly for SMBs looking to reach broad streaming audiences during tentpole events.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "competitive_intel": {
+      "landscape": "MNTN: no news today; Vibe.co: no news today; Tatari: no news today; Roku: no news today; Amazon: retail media context only (no CTV ad product news); NBCU: no ad product news today.",
+      "mntn": [],
+      "vibe_co": [],
+      "tatari": [],
+      "roku": [],
+      "amazon": [],
+      "nbcu": []
+    },
+    "ua_partners": [],
+    "partner_signals": [],
+    "advertiser_trends": [
+      {
+        "insight": "Walmart's global ad spend reached $6.4B (up 46% YoY) and $6B in the U.S. (up ~25%), cementing its position as the #2 U.S. retail media network behind Amazon's $68B empire. Walmart is investing in a more sophisticated ad tech stack for 2027, suggesting retail media budgets will increasingly flow into CTV and streaming channels where Walmart brands seek performance outcomes.",
+        "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "social_media": [
+      {
+        "insight": "Creator economy leaders predict 2027 will see a de-emphasis on engagement metrics in favor of creativity and longer-form storytelling, with brands and platforms still building infrastructure to support this shift. As creator budgets migrate toward longer-form video, CTV platforms like Universal Ads are well-positioned to capture overflow from social video budgets seeking more premium, brand-safe environments.",
+        "url": "https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "uk_market": [],
+    "policy_regulation": [],
+    "market_signals": [],
+    "deals_signals": []
+  }
+}
