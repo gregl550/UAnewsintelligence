@@ -1,0 +1,117 @@
+{
+  "article_count": 52,
+  "briefing": {
+    "executive_summary": "Today's feed is dominated by entertainment programming news (Harry Potter viewership records, Peacock renewals) with minimal actionable advertising or CTV ad tech content. The most relevant item for Universal Ads is Amazon's new TV app targeting capability via ad spreadsheets, which signals continued self-serve tooling expansion on the Amazon DSP side. Identity data accuracy surfaces as a pointed industry concern in AdExchanger, relevant to UA's data partner ecosystem. AI agents in ad buying received a year-in-review treatment from AdWeek, underscoring the accelerating shift toward automated media buying that UA should track. Overall, this is a quiet post-holiday news day with no major competitive moves, funding rounds, or policy developments.",
+    "key_themes": [
+      "Post-holiday quiet period with minimal ad tech news",
+      "Amazon expanding self-serve CTV targeting controls",
+      "Identity data accuracy costs drawing industry scrutiny",
+      "AI agents reshaping ad buying workflows"
+    ],
+    "top_stories": [
+      {
+        "title": "Amazon's ad spreadsheets can now pick TV apps. A blank cell bans them",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbXdWaE91LU5KUVMxZDdISDZCMXIyRHFRTGFnMV8yTWZGdndHTGh3MUN4VFI0Y3doWmttT0p3dGF6WHpBcDRxNzNYbHVRMmNObVo5WHhFX3IyR3NBTm42eEJJenUzd1EzdlhkMXptYW1HdlAxSkdBOTBjT1loZTVIeDR2ODBHZVEzRnU5NTdB?oc=5",
+        "source": "PPC Land / Amazon Streaming TV News",
+        "published": "2026-12-27",
+        "relevance_score": 3,
+        "categories": [
+          "competitive_intelligence"
+        ],
+        "summary": "Amazon has updated its self-serve ad buying tools to allow advertisers to select specific TV apps for targeting via spreadsheet-based controls, with a blank cell functioning as a ban on a given app. This granular app-level targeting control is a meaningful UX and capability enhancement for Amazon's self-serve CTV stack.",
+        "ua_implications": "Amazon is deepening self-serve CTV targeting granularity, giving performance advertisers more control over placement selection \u2014 a capability SMB and DTC advertisers increasingly expect. Universal Ads should audit whether its own platform offers comparable app-level or publisher-level inclusion/exclusion controls in the self-serve UI, and prioritize surfacing that functionality more prominently in onboarding and documentation if it already exists.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "Inaccurate Identity Data: Who Pays The Price",
+        "url": "https://www.adexchanger.com/content-studio/inaccurate-identity-data-who-pays-the-price/",
+        "source": "AdExchanger",
+        "published": "2026-12-28",
+        "relevance_score": 3,
+        "categories": [
+          "policy_regulation"
+        ],
+        "summary": "AdExchanger examines the financial exposure created by inaccurate identity data in programmatic advertising, asking who ultimately bears the cost when identity resolution data is wrong. The piece challenges the industry's assumption that heavy investment in identity solutions automatically translates to effective targeting.",
+        "ua_implications": "Universal Ads' data partnerships with LiveRamp, TransUnion, and Experian are only as valuable as the accuracy of the underlying identity graphs. UA should evaluate and communicate to advertisers the quality and match-rate benchmarks of its identity partners \u2014 particularly for SMB advertisers who may not have the sophistication to audit data quality themselves. This is a potential trust and differentiation angle.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "How AI Agents Took Over Ad Buying and Shopping",
+        "url": "https://www.adweek.com/media/how-ai-agents-took-over-ad-buying-and-shopping/",
+        "source": "AdWeek",
+        "published": "2026-12-28",
+        "relevance_score": 3,
+        "categories": [
+          "advertiser_trends"
+        ],
+        "summary": "AdWeek's year-in-review piece documents how AI agents moved into ad buying and shopping in 2026, from Amazon opening its ad stack to agents to Meta's Muse being blocked from certain storefronts. The piece frames AI agents as a structural shift in how media is planned, bought, and optimized.",
+        "ua_implications": "As AI agents increasingly act as autonomous media buyers \u2014 especially for SMB and DTC advertisers \u2014 Universal Ads' self-serve platform needs to consider API accessibility and agent-friendly interfaces. If competitors like MNTN or Amazon make their platforms agent-accessible before UA does, they will capture the next generation of automated buyers. UA should assess its API maturity and whether an AI agent integration roadmap exists.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "competitive_intel": {
+      "landscape": "MNTN: no news today; Vibe.co: no news today; Tatari: no news today; Roku: no news today; Amazon: 1 item (self-serve TV app targeting update); NBCU: no news today.",
+      "mntn": [],
+      "vibe_co": [],
+      "tatari": [],
+      "roku": [],
+      "amazon": [
+        {
+          "insight": "Amazon updated its self-serve ad buying spreadsheet tools to allow advertisers to select or exclude specific TV apps for CTV targeting \u2014 a blank cell bans a given app. This incremental but meaningful UX improvement gives SMB and performance advertisers more precise inventory control within Amazon's DSP, reducing wasted spend on irrelevant apps. Universal Ads should evaluate whether its own platform offers equivalent app-level or channel-level exclusion/inclusion controls in a comparably accessible self-serve format, and if not, accelerate that roadmap item before Amazon's tooling becomes the SMB standard for CTV placement control.",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbXdWaE91LU5KUVMxZDdISDZCMXIyRHFRTGFnMV8yTWZGdndHTGh3MUN4VFI0Y3doWmttT0p3dGF6WHpBcDRxNzNYbHVRMmNObVo5WHhFX3IyR3NBTm42eEJJenUzd1EzdlhkMXptYW1HdlAxSkdBOTBjT1loZTVIeDR2ODBHZVEzRnU5NTdB?oc=5",
+          "business_units": [
+            "Platform Partnerships"
+          ],
+          "regions": []
+        }
+      ],
+      "nbcu": []
+    },
+    "ua_partners": [
+      {
+        "partner": "Canva",
+        "headline": "Canva Surveys Consumers on Brands",
+        "insight": "Canva published consumer research on brand perceptions, reinforcing its positioning as a data-informed creative platform rather than just a design tool. For Universal Ads, this signals Canva's continued investment in content and thought leadership that supports its broader marketing ecosystem relevance \u2014 strengthening the case for Canva as a creative production partner for UA advertisers building CTV assets.",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VTG9kLWV4UHUyT2hWVC10MUVuczliQXFMMHkzSUdUTUhvZm5VMmNpUThSUm5pN25qMHhrOVdyZkY1aW1BcFhsdFN3RlNjZkZhY1V0R3NEeG9BcmxHdmMtWGF5cFpVcnBsZkNWYmtyN1lCQnNVN1E?oc=5"
+      }
+    ],
+    "partner_signals": [],
+    "advertiser_trends": [
+      {
+        "insight": "AdWeek's year-in-review on AI agents documents the structural shift toward automated, agent-driven ad buying in 2026 \u2014 from Amazon opening its ad stack to agents to social platforms restricting agent access. This signals that the next wave of self-serve advertisers, particularly tech-forward SMBs and DTC brands, will expect their media platforms to be accessible programmatically via agents and APIs, not just through manual UIs.",
+        "url": "https://www.adweek.com/media/how-ai-agents-took-over-ad-buying-and-shopping/",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "social_media": [],
+    "uk_market": [
+      {
+        "insight": "BARB data confirms 2.7 million UK viewers watched the HBO Max Harry Potter premiere on Christmas Day \u2014 the first time a non-UK-originated show topped BARB's daily streaming chart on that date. This signals HBO Max's growing audience scale in the UK and raises the profile of premium streaming inventory as an ad environment, though Harry Potter launched without ads on HBO Max UK.",
+        "url": "https://www.advanced-television.com/2026/12/26/data-2-7m-watch-harry-potter-premiere-on-hbo-max-in-uk/",
+        "regions": [
+          "UK"
+        ]
+      }
+    ],
+    "policy_regulation": [
+      {
+        "insight": "AdExchanger examines the hidden financial costs of inaccurate identity data in programmatic advertising, challenging the assumption that investment in identity resolution guarantees targeting effectiveness. The piece raises accountability questions about which party in the supply chain \u2014 data provider, DSP, or advertiser \u2014 absorbs losses from bad data, with implications for how identity partner SLAs and data quality standards should be structured.",
+        "url": "https://www.adexchanger.com/content-studio/inaccurate-identity-data-who-pays-the-price/"
+      }
+    ],
+    "market_signals": [],
+    "deals_signals": []
+  }
+}
