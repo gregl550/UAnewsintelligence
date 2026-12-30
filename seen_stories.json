@@ -13901,6 +13901,34 @@
       "normalized_title": "playstation-has-been-training-ai-on-your-personal-data-for-months",
       "event_key": "playstation-has-training-personal-data",
       "headline": "PlayStation has been training AI on your personal data for months"
+    },
+    {
+      "date_sent": "2026-12-30",
+      "url": "https://deadline.com/2026/12/texans-eagles-amazon-christmas-eve-football-ratings-1237260252/",
+      "normalized_title": "texans-eagles-clash-helps-amazon-score-biggest-christmas-eve-game-in-over-30-years",
+      "event_key": "texans-eagles-clash-helps-amazon",
+      "headline": "Texans-Eagles Clash Helps Amazon Score Biggest Christmas Eve Game In Over 30 Years"
+    },
+    {
+      "date_sent": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTJHRHVRUDJYcmZ1MW1JWmhLVW44SlJBa29DTk9lZWhfOHNEd0VBVmVQRHpOeFlScHpvbGUtTFkyd1g2cUF6eWNWbzBLLWxCV3JDZ2RZNmJuOElaRXBFVzdBdmFKNThLNElldUFCa0hwX0dpMGY5MjlEZi1MN2h1Z1Ezb2RIS0lzVzROVjdoOVo4NkQ4QkZCQlVoSFkzNENwNlBEVGVIS0VNZXhQUXJNLVoxUVNYLVZSMmc?oc=5",
+      "normalized_title": "the-trade-desk-s-global-growth-can-apac-and-emea-lead-recovery",
+      "event_key": "the-trade-desk-global-growth",
+      "headline": "The Trade Desk's Global Growth: Can APAC and EMEA Lead Recovery?"
+    },
+    {
+      "date_sent": "2026-12-30",
+      "url": "https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/",
+      "normalized_title": "retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales",
+      "event_key": "retail-media-meets-merchandising-how",
+      "headline": "Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales"
+    },
+    {
+      "date_sent": "2026-12-30",
+      "url": "https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "normalized_title": "openai-and-google-introduced-ai-visibility-tools-in-2026-including-chatgpt-brand-mention-tracking",
+      "event_key": "openai-and-google-introduced-visibility",
+      "headline": ""
     }
   ]
 }

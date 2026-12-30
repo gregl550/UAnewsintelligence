@@ -1,0 +1,115 @@
+{
+  "article_count": 44,
+  "briefing": {
+    "executive_summary": "Today's feed is notably light on actionable ad tech signal, with no major competitor launches, funding rounds, or significant industry moves. The most substantive financial story is Amazon's Christmas Eve NFL game on Prime Video drawing its biggest audience in over 30 years, underscoring the growing value of live sports inventory on streaming platforms \u2014 a direct signal for CTV ad pricing and scarcity heading into 2027. The Trade Desk's international recovery story points to APAC and EMEA as the next growth frontiers for programmatic CTV, relevant context as Universal Ads considers its own international roadmap. Retail media convergence continues to accelerate, with Albertsons and Razorfish demonstrating how trade dollars are flowing into addressable media channels. No significant competitor or partner news surfaced today.",
+    "key_themes": [
+      "Live sports driving streaming viewership and CTV inventory value",
+      "The Trade Desk's international recovery and APAC/EMEA growth outlook",
+      "Retail media and trade dollar convergence with addressable media"
+    ],
+    "top_stories": [
+      {
+        "title": "Texans-Eagles Clash Helps Amazon Score Biggest Christmas Eve Game In Over 30 Years",
+        "url": "https://deadline.com/2026/12/texans-eagles-amazon-christmas-eve-football-ratings-1237260252/",
+        "source": "Deadline",
+        "published": "2026-12-30",
+        "relevance_score": 4,
+        "categories": [
+          "advertiser_trends",
+          "market_signals"
+        ],
+        "summary": "Amazon Prime Video's Christmas Eve NFL broadcast drew its largest audience for a Christmas Eve game in over 30 years, cementing live sports as the crown jewel of streaming inventory. The Texans-Eagles matchup underscores that premium live sports on AVOD/streaming platforms commands outsized viewership and, by extension, premium CPMs. This directly validates the broader industry shift of ad dollars toward streaming sports inventory.",
+        "ua_implications": "Amazon's record sports viewership reinforces the premium value of live event inventory on streaming platforms. Universal Ads should proactively surface Peacock's live sports inventory (NFL Wild Card, Premier League, Olympics legacy content) to SMB and performance advertisers as a high-attention, brand-safe environment that justifies higher CPMs \u2014 and develop messaging that contrasts Peacock's sports credentials against Amazon's growing live sports library to retain advertiser consideration.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "The Trade Desk's Global Growth: Can APAC and EMEA Lead Recovery?",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTJHRHVRUDJYcmZ1MW1JWmhLVW44SlJBa29DTk9lZWhfOHNEd0VBVmVQRHpOeFlScHpvbGUtTFkyd1g2cUF6eWNWbzBLLWxCV3JDZ2RZNmJuOElaRXBFVzdBdmFKNThLNElldUFCa0hwX0dpMGY5MjlEZi1MN2h1Z1Ezb2RIS0lzVzROVjdoOVo4NkQ4QkZCQlVoSFkzNENwNlBEVGVIS0VNZXhQUXJNLVoxUVNYLVZSMmc?oc=5",
+        "source": "TradingView",
+        "published": "2026-12-30",
+        "relevance_score": 3,
+        "categories": [
+          "market_signals"
+        ],
+        "summary": "Analysis of The Trade Desk's recovery trajectory suggests APAC and EMEA markets may outpace North America in programmatic growth as the platform rebounds from recent headwinds. International expansion is being cited as a key lever for TTD's 2027 outlook. This reflects a broader programmatic industry trend of diversifying revenue geographically.",
+        "ua_implications": "TTD's international pivot signals that global programmatic demand is growing faster outside the US. Universal Ads, currently US-focused, should track whether international advertiser demand is flowing toward CTV platforms with US-only inventory \u2014 and assess whether cross-border targeting capabilities or international brand reach messaging could become a competitive gap to address.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales",
+        "url": "https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/",
+        "source": "AdWeek",
+        "published": "2026-12-30",
+        "relevance_score": 3,
+        "categories": [
+          "advertiser_trends"
+        ],
+        "summary": "Albertsons Media Collective and Razorfish are demonstrating how traditional trade marketing dollars are being redirected into addressable media placements, blurring the line between merchandising budgets and media buys. The case study highlights the convergence of retail media networks with brand and performance advertising. This signals continued acceleration of retail media as a budget category competing with CTV for performance-oriented spend.",
+        "ua_implications": "As trade dollars migrate into retail media, Universal Ads should sharpen its positioning against retail media networks for performance advertisers \u2014 particularly CPG and grocery brands. Universal Ads' ability to deliver outcome-based TV advertising with first-party NBCU audience data is a direct counterpoint to retail media's closed-loop attribution. Consider developing CPG-specific case studies that demonstrate comparable or superior ROAS against retail media benchmarks.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "competitive_intel": {
+      "landscape": "MNTN: no news today; Vibe.co: no news today; Tatari: no news today; Roku: no news today; Amazon: 1 item (live sports viewership record); NBCU: no news today.",
+      "mntn": [],
+      "vibe_co": [],
+      "tatari": [],
+      "roku": [],
+      "amazon": [
+        {
+          "insight": "Amazon Prime Video's Christmas Eve NFL game (Texans vs. Eagles) delivered the biggest Christmas Eve game audience in over 30 years, reinforcing Prime Video's position as a must-buy live sports CTV platform. This strengthens Amazon's argument to performance advertisers that streaming sports inventory delivers mass reach \u2014 a capability Universal Ads must counter by aggressively promoting Peacock's live sports credentials and NBCUniversal's NFL, Premier League, and Olympics content portfolio.",
+          "url": "https://deadline.com/2026/12/texans-eagles-amazon-christmas-eve-football-ratings-1237260252/",
+          "business_units": [
+            "Platform Partnerships"
+          ],
+          "regions": []
+        }
+      ],
+      "nbcu": []
+    },
+    "ua_partners": [],
+    "partner_signals": [],
+    "advertiser_trends": [
+      {
+        "insight": "Albertsons Media Collective and Razorfish's retail media-merchandising integration shows trade budgets increasingly flowing into addressable media. CPG brands allocating trade dollars to retail media networks represent a potential budget pool that CTV platforms like Universal Ads could compete for, particularly as CTV measurement capabilities close the attribution gap with retail media's closed-loop reporting.",
+        "url": "https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "social_media": [],
+    "uk_market": [],
+    "policy_regulation": [
+      {
+        "insight": "OpenAI and Google introduced AI visibility tools in 2026 \u2014 including ChatGPT brand mention tracking and Google's generative AI performance reports in Search Console \u2014 that could disrupt a nascent cottage industry of GEO (Generative Engine Optimization) startups. While not directly a CTV issue, the broader trend of AI intermediating brand discovery has implications for how advertisers think about upper-funnel spend and attribution across all channels including CTV.",
+        "url": "https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+      }
+    ],
+    "market_signals": [
+      {
+        "company": "Amazon",
+        "headline": "Prime Video's Christmas Eve NFL Game Draws Largest Audience for Christmas Eve in 30+ Years",
+        "metric": "Biggest Christmas Eve game audience in over 30 years (specific viewership figure not disclosed in article)",
+        "url": "https://deadline.com/2026/12/texans-eagles-amazon-christmas-eve-football-ratings-1237260252/"
+      },
+      {
+        "company": "The Trade Desk",
+        "headline": "TTD Eyes APAC and EMEA to Lead Programmatic Recovery in 2027",
+        "metric": "International markets (APAC, EMEA) flagged as primary growth levers; specific revenue figures not cited in article excerpt",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTJHRHVRUDJYcmZ1MW1JWmhLVW44SlJBa29DTk9lZWhfOHNEd0VBVmVQRHpOeFlScHpvbGUtTFkyd1g2cUF6eWNWbzBLLWxCV3JDZ2RZNmJuOElaRXBFVzdBdmFKNThLNElldUFCa0hwX0dpMGY5MjlEZi1MN2h1Z1Ezb2RIS0lzVzROVjdoOVo4NkQ4QkZCQlVoSFkzNENwNlBEVGVIS0VNZXhQUXJNLVoxUVNYLVZSMmc?oc=5"
+      }
+    ],
+    "deals_signals": []
+  }
+}
