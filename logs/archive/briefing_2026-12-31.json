@@ -1,0 +1,128 @@
+{
+  "article_count": 33,
+  "briefing": {
+    "executive_summary": "Today's feed is dominated by year-end entertainment content with limited actionable ad tech signal, but one story stands out: Deadline's streaming industry report card confirms all major streamers \u2014 including Peacock \u2014 are now profitable, a meaningful inflection point for AVOD/FAST ad inventory supply heading into 2027. AppLovin's trajectory from mobile gaming to a would-be Madison Avenue force, anchored by its $1.5B Criteo acquisition, signals a potential new competitive layer in the broader programmatic ecosystem that CTV platforms should watch. Agentic commerce is emerging as a structural shift in how consumers discover and purchase, with implications for performance attribution and audience targeting on CTV. No significant competitor or partner news surfaced in today's feed.",
+    "key_themes": [
+      "Streaming profitability milestone across all major platforms",
+      "AppLovin's expansion into broader ad tech via Criteo acquisition",
+      "Agentic commerce reshaping performance attribution and retail media"
+    ],
+    "top_stories": [
+      {
+        "title": "Streaming Report Cards 2026: As Industry Hits The Black, Some Red Lights Could Soon Flash",
+        "url": "https://deadline.com/2026/12/streaming-service-report-cards-2026-1237259185/",
+        "source": "Deadline",
+        "published": "2026-12-31",
+        "relevance_score": 4,
+        "categories": [
+          "industry_trends"
+        ],
+        "summary": "All major streaming platforms, including Peacock, have reached profitability in 2026 \u2014 a sector-wide milestone. Despite reaching the black, the industry faces upheaval, with Netflix experiencing layoffs and Paramount outmaneuvering rivals competitively. The report suggests financial sustainability is now table stakes, with differentiation battles intensifying.",
+        "ua_implications": "Peacock's profitability milestone strengthens NBCU's position as a credible premium CTV ad partner and validates Universal Ads' inventory story. Universal Ads should accelerate messaging around Peacock's scale and profitability as proof points for SMB and DTC advertisers evaluating CTV \u2014 particularly against Roku and Amazon who have led the AVOD narrative. The 'upheaval' framing also signals that content differentiation wars will intensify in 2027, potentially driving premium CPM pressure on Peacock inventory that UA should factor into pricing strategy.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon",
+        "url": "https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "source": "Digiday",
+        "published": "2026-12-31",
+        "relevance_score": 3,
+        "categories": [
+          "deals_signals",
+          "industry_trends"
+        ],
+        "summary": "AppLovin's $1.5B proposed acquisition of Criteo positions it as one of the most consequential independent ad tech players heading into 2027, expanding well beyond its mobile gaming roots. The company posted 66% YoY revenue growth in Q4 2025 and sustained momentum throughout 2026. Its ambitions now extend to Madison Avenue-scale influence across the broader media buy.",
+        "ua_implications": "If AppLovin-Criteo closes, it creates a vertically integrated performance ad stack spanning mobile, retargeting, and potentially CTV \u2014 directly competing for the SMB and DTC performance advertiser budgets that Universal Ads targets. UA should assess whether Criteo's retargeting customer base (heavily e-commerce/DTC) could be redirected to AppLovin's future CTV ambitions, and whether Universal Ads needs to sharpen its own performance narrative and attribution story for DTC advertisers before this combined entity matures.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "How agentic commerce could shake out in 2027",
+        "url": "https://www.modernretail.co/technology/how-agentic-commerce-could-shake-out-in-2027/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "source": "Modern Retail",
+        "published": "2026-12-31",
+        "relevance_score": 3,
+        "categories": [
+          "advertiser_trends"
+        ],
+        "summary": "AI agents are increasingly making autonomous purchasing decisions on behalf of consumers, but the experience remains inconsistent \u2014 missing confirmations, adding friction, and struggling with nuanced tasks. Industry analysts estimate the agentic commerce category will mature significantly in 2027, reshaping how consumers discover and buy products. The shift has direct implications for performance attribution models that rely on click-based or session-based signals.",
+        "ua_implications": "As agentic shopping reduces direct consumer touchpoints, last-touch attribution models used by many SMB and DTC advertisers on CTV will become less reliable. Universal Ads should proactively engage its measurement partners (Measured, Haus, Fairing) to develop agentic-compatible incrementality frameworks before advertisers begin questioning CTV's role in an AI-mediated purchase funnel. This is also a potential positioning opportunity \u2014 CTV's brand-awareness role becomes more defensible if lower-funnel clicks are increasingly agent-driven.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "Netflix's 'His & Hers' Was the Most-Watched TV Series of 2026; 'Dick Clark's New Year's Rockin' Eve' Tops Specials",
+        "url": "https://variety.com/2026/tv/news/netflix-his-hers-most-watched-tv-series-2026-1236986410/",
+        "source": "Variety",
+        "published": "2026-12-31",
+        "relevance_score": 3,
+        "categories": [
+          "industry_trends"
+        ],
+        "summary": "Netflix's 'His & Hers' attracted 25.6 million viewers over its 35-day multiplatform window, making it the most-watched entertainment series of 2026 per Nielsen ratings. The data underscores the audience scale premium streaming content can generate. Broadcast specials like Dick Clark's New Year's Rockin' Eve continue to hold cultural relevance at key calendar moments.",
+        "ua_implications": "Netflix's audience scale on ad-free and ad-supported tiers demonstrates the intensity of competition for viewer attention in premium streaming. For Universal Ads, this reinforces the importance of Peacock's content slate and live event strategy \u2014 Universal Ads should use Peacock's live sports and tentpole event inventory as a differentiator, since Netflix's dominant position is in on-demand content where UA does not currently compete directly.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "competitive_intel": {
+      "landscape": "MNTN: no news today; Vibe.co: no news today; Tatari: no news today; Roku: no news today; Amazon: no news today; NBCU: 1 item (Peacock profitability milestone in Deadline streaming report cards).",
+      "mntn": [],
+      "vibe_co": [],
+      "tatari": [],
+      "roku": [],
+      "amazon": [],
+      "nbcu": [
+        {
+          "insight": "Deadline's 2026 streaming report cards confirm Peacock has crossed into profitability, completing a full-industry sweep where every major streaming platform is now in the black. This validates Peacock as a financially stable, premium CTV advertising environment \u2014 a credibility point Universal Ads can use with SMB advertisers who have historically been skeptical of betting ad budgets on loss-making platforms. UA should update its sales collateral and self-serve onboarding messaging to reference Peacock's profitability milestone as a trust signal.",
+          "url": "https://deadline.com/2026/12/streaming-service-report-cards-2026-1237259185/",
+          "business_units": [
+            "Platform Partnerships"
+          ],
+          "regions": []
+        }
+      ]
+    },
+    "ua_partners": [],
+    "partner_signals": [],
+    "advertiser_trends": [
+      {
+        "insight": "Agentic commerce is projected to mature significantly in 2027, with AI agents autonomously completing purchases on behalf of consumers \u2014 disrupting click-based attribution models that many performance advertisers rely on. DTC and e-commerce brands running CTV campaigns may begin questioning attribution chains as agent-mediated purchases obscure the consumer journey. Universal Ads' measurement partner integrations will need to evolve to support incrementality-first measurement before this shift erodes advertiser confidence in CTV performance claims.",
+        "url": "https://www.modernretail.co/technology/how-agentic-commerce-could-shake-out-in-2027/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "social_media": [],
+    "uk_market": [],
+    "policy_regulation": [],
+    "market_signals": [
+      {
+        "company": "AppLovin",
+        "headline": "AppLovin's $1.5B Criteo Acquisition Positions It as Dominant Independent Ad Tech Force in 2027",
+        "metric": "$1.66B Q4 2025 revenue, +66% YoY; adjusted EBITDA $1.4B, +82% YoY",
+        "url": "https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+      }
+    ],
+    "deals_signals": [
+      {
+        "date": "Dec 31",
+        "type": "acquisition",
+        "parties": "AppLovin acquires Criteo ($1.5B proposed)",
+        "summary": "AppLovin's proposed $1.5B acquisition of Criteo would combine a high-growth mobile performance ad platform with Criteo's retargeting and commerce media stack, creating a broad independent ad tech competitor with potential CTV ambitions targeting DTC advertisers.",
+        "url": "https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+      }
+    ]
+  }
+}

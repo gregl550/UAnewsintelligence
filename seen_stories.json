@@ -13929,6 +13929,34 @@
       "normalized_title": "openai-and-google-introduced-ai-visibility-tools-in-2026-including-chatgpt-brand-mention-tracking",
       "event_key": "openai-and-google-introduced-visibility",
       "headline": ""
+    },
+    {
+      "date_sent": "2026-12-31",
+      "url": "https://deadline.com/2026/12/streaming-service-report-cards-2026-1237259185/",
+      "normalized_title": "streaming-report-cards-2026-as-industry-hits-the-black-some-red-lights-could-soon-flash",
+      "event_key": "streaming-report-cards-industry-hits",
+      "headline": "Streaming Report Cards 2026: As Industry Hits The Black, Some Red Lights Could Soon Flash"
+    },
+    {
+      "date_sent": "2026-12-31",
+      "url": "https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "normalized_title": "how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon",
+      "event_key": "how-applovin-graduated-tech-talisman",
+      "headline": "How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon"
+    },
+    {
+      "date_sent": "2026-12-31",
+      "url": "https://www.modernretail.co/technology/how-agentic-commerce-could-shake-out-in-2027/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+      "normalized_title": "how-agentic-commerce-could-shake-out-in-2027",
+      "event_key": "how-agentic-commerce-could-shake",
+      "headline": "How agentic commerce could shake out in 2027"
+    },
+    {
+      "date_sent": "2026-12-31",
+      "url": "https://variety.com/2026/tv/news/netflix-his-hers-most-watched-tv-series-2026-1236986410/",
+      "normalized_title": "netflix-s-his-hers-was-the-most-watched-tv-series-of-2026-dick-clark-s-new-year-s-rockin-eve-tops-specials",
+      "event_key": "netflix-his-hers-was-the",
+      "headline": "Netflix's 'His & Hers' Was the Most-Watched TV Series of 2026; 'Dick Clark's New Year's Rockin' Eve' Tops Specials"
     }
   ]
 }
