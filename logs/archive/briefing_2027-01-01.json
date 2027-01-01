@@ -1,0 +1,100 @@
+{
+  "article_count": 31,
+  "briefing": {
+    "executive_summary": "Today's feed is dominated by New Year's Day entertainment coverage with very limited ad tech signal \u2014 a quiet start to 2027. The most actionable story for Universal Ads comes from Digiday's dual coverage of publisher and agency AI agent adoption: indie agencies are actively offloading media buying operations to AI agents, with one performance agency cutting 50 hours/month from buyer workloads, signaling a structural shift in how self-serve platforms will need to serve this evolving buyer class. Publishers are making bold 2027 calls including AI companies becoming major media buyers and publishers competing directly with broadcasters \u2014 a trend worth tracking for CTV inventory dynamics. New state tech laws taking effect January 1st introduce fresh restrictions on algorithmic feeds and AI interactions, particularly affecting youth-targeted advertising. No competitor or partner news surfaced in today's feed.",
+    "key_themes": [
+      "AI agents reshaping media buying workflows at indie agencies",
+      "Publisher predictions for 2027: AI buyers and broadcaster competition",
+      "New state tech and AI laws effective January 1, 2027"
+    ],
+    "top_stories": [
+      {
+        "title": "Why indie agencies are handing over their operation to AI agents",
+        "url": "https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/",
+        "source": "Digiday",
+        "published": "2027-01-01",
+        "relevance_score": 4,
+        "categories": [
+          "advertiser_trends"
+        ],
+        "summary": "Small and mid-sized independent agencies are deploying AI agents for media buying, QA, and campaign reporting at scale. Butler/Till expects 20% of client media dollars to flow through AI buying agents next year; Level agency cut 50 hours/month from buyer workloads. Notably, 99% of marketers still require human approval before AI-executed buys go live.",
+        "ua_implications": "As self-serve CTV's core SMB and indie agency segment automates media buying, Universal Ads must ensure its platform is API-accessible and agent-compatible \u2014 if AI buying agents can't natively interface with UA's self-serve UI, budgets will flow to platforms that offer programmatic or API-first access. UA should evaluate whether its campaign management endpoints support agent-driven execution and surface this capability in SMB and agency marketing.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
+        "url": "https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/",
+        "source": "Digiday",
+        "published": "2027-01-01",
+        "relevance_score": 3,
+        "categories": [
+          "advertiser_trends"
+        ],
+        "summary": "C-suite executives at major publishers predict AI companies will become significant media buyers in 2027, publishers will compete more directly with broadcasters, and audiences will place a renewed premium on human-authored journalism. The predictions signal accelerating structural disruption to both content distribution and ad buying pipelines.",
+        "ua_implications": "If AI companies emerge as direct media buyers \u2014 purchasing inventory on behalf of brands or agents \u2014 Universal Ads' self-serve interface becomes a potential direct channel for that spend. UA should assess whether its onboarding and targeting UX is designed for non-human or agent-initiated account creation, and whether its publisher network positions it ahead of competitors when AI buyers start allocating CTV budgets programmatically.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "title": "Meet the new tech laws of 2027",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "source": "The Verge",
+        "published": "2027-01-01",
+        "relevance_score": 3,
+        "categories": [
+          "policy_regulation"
+        ],
+        "summary": "Multiple US state tech laws took effect January 1, 2027, including bans on algorithmic social media feeds for minors, transparency requirements for frontier AI model companies, and restrictions on AI chatbot interactions with children. New York's algorithmic feed restrictions kick in January 25th.",
+        "ua_implications": "State-level algorithmic restrictions on minors' social media feeds may accelerate advertiser reallocation from youth-targeted social inventory toward CTV platforms that offer contextual and household-level targeting \u2014 a positioning opportunity for Universal Ads as a brand-safe alternative. UA's compliance and product teams should confirm targeting controls meet emerging state standards, particularly for any campaigns reaching co-viewing households with minors.",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "competitive_intel": {
+      "landscape": "MNTN: no news today; Vibe.co: no news today; Tatari: no news today; Roku: no news today; Amazon: no news today; NBCU: no news today.",
+      "mntn": [],
+      "vibe_co": [],
+      "tatari": [],
+      "roku": [],
+      "amazon": [],
+      "nbcu": []
+    },
+    "ua_partners": [],
+    "partner_signals": [],
+    "advertiser_trends": [
+      {
+        "insight": "Indie agencies are deploying AI agents to manage up to 20% of client media dollars, with tools cutting 50 hours/month from buyer workloads \u2014 signaling that self-serve CTV platforms must be agent-compatible to capture this evolving spend.",
+        "url": "https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      },
+      {
+        "insight": "Publisher executives predict AI companies will become direct media buyers in 2027 and that publishers will increasingly compete with broadcasters \u2014 both trends that could reshape CTV inventory demand and distribution dynamics.",
+        "url": "https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/",
+        "business_units": [
+          "Platform Partnerships"
+        ],
+        "regions": []
+      }
+    ],
+    "social_media": [],
+    "uk_market": [],
+    "policy_regulation": [
+      {
+        "insight": "As of January 1, 2027, new US state laws ban algorithmic social feeds for minors, require AI transparency, and restrict AI chatbot interactions with children \u2014 creating potential budget reallocation pressure from social to CTV for youth-adjacent advertisers seeking compliant environments.",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+      }
+    ],
+    "market_signals": [],
+    "deals_signals": []
+  }
+}
